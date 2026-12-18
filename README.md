@@ -2,24 +2,24 @@
 
 Repository: web-20; branch: part-0013.
 
-Sitemap main commit: `dc67a2d2df5f96ae0df00434b90c0b47e7d28c8d`.
+Sitemap main commit: `bfe5fbdff3eab71efcc18033d236d95d67e165fe`.
 
 These counts describe this run. Previously successful pages are retained.
 
 | Metric | Value |
 |---|---:|
 | Assigned URLs | 1596 |
-| Processed | 1596 |
-| Successful | 1595 |
+| Processed | 1 |
+| Successful | 0 |
 | Failed | 1 |
-| Already successful / skipped | 0 |
+| Already successful / skipped | 1595 |
 | Pages no longer in sitemap | 0 |
 | Successful pages in current sitemap | 1595 |
-| Started (UTC) | 2026-12-17T03:57:12.4233065Z |
-| Finished (UTC) | 2026-12-17T04:06:04.3601773Z |
-| Duration | 00:08:51.9368708 |
-| Download bytes | 42718252 |
-| Upload bytes | 2056109 |
+| Started (UTC) | 2026-12-18T02:15:20.6279709Z |
+| Finished (UTC) | 2026-12-18T02:15:26.9389180Z |
+| Duration | 00:00:06.3109471 |
+| Download bytes | 33120 |
+| Upload bytes | 4649 |
 
 Traffic counters cover the HTTP transport used for requests, including redirects and challenge requests; they exclude Git transfers.
 
